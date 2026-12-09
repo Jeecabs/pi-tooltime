@@ -238,9 +238,9 @@ footer .links a:hover{color:var(--fg)}
 
 <div class="ticker">
   <div class="wrap">
-    <span class="date">08/05/2026</span>
+    <span class="date">12/10/2026</span>
     <span class="tag green">Stable</span>
-    <span class="item"><span class="ver">v1.0.0</span> is the stable Core v1 release. Pin the exact tag for reproducible installs.</span>
+    <span class="item"><span class="ver">v1.1.0</span> is the stable Core v1 release. Pin the exact tag for reproducible installs.</span>
     <a class="link more" href="https://github.com/Jeecabs/pi-tooltime/blob/main/CHANGELOG.md">Changelog ↗</a>
   </div>
 </div>
@@ -254,7 +254,7 @@ footer .links a:hover{color:var(--fg)}
     </p>
     <div class="install reveal" style="animation-delay:.18s">
       <span class="p">$</span>
-      <span class="cmd">pi install git:github.com/Jeecabs/pi-tooltime@<span class="ver">v1.0.0</span></span>
+      <span class="cmd">pi install git:github.com/Jeecabs/pi-tooltime@<span class="ver">v1.1.0</span></span>
       <button onclick="copyCmd(this)" aria-live="polite">Copy</button>
     </div>
     <p class="req reveal" style="animation-delay:.22s">Pi 1.2.0+, Node.js 22.19.0+, installed from Git, not npm</p>
@@ -464,7 +464,7 @@ suspected avoidable wall: <span class="g">28s</span>
       </div>
     </div>
     <div class="rule">
-      <b>Remove it.</b> <code>pi remove git:github.com/Jeecabs/pi-tooltime@v1.0.0</code>
+      <b>Remove it.</b> <code>pi remove git:github.com/Jeecabs/pi-tooltime@v1.1.0</code>
       (add <code>-l</code> for a project-local install). Remove does not delete analytics or
       config; the <a href="https://github.com/Jeecabs/pi-tooltime#uninstall-and-delete-data">README</a>
       has the full deletion steps.
@@ -542,7 +542,7 @@ console.log(formatAnalysis(analysis,
 <footer>
   <div class="wrap">
     <p class="fine">
-      <span class="ver">v1.0.0</span><br>
+      <span class="ver">v1.1.0</span><br>
       Pi Tooltime inspects task prompts, tool inputs, and tool results in memory, and persists
       only allowlisted analytics fields.
     </p>
@@ -558,7 +558,7 @@ console.log(formatAnalysis(analysis,
 
 </div>
 <script>
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 document.querySelectorAll(".ver").forEach((el) => { el.textContent = "v" + VERSION; });
 
 const root = document.documentElement, btn = document.getElementById("theme-btn");
