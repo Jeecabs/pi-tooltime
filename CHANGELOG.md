@@ -6,9 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-10
+
 ### Changed
 
 - Raised the Pi peer floor to 1.2.0. Coaching only applies to user prompts, which relies on the `messageType` field of `before_agent_start`.
+- Updated `@earendil-works/pi-coding-agent` development dependency to `^1.9.0` and patched transitive dependency security advisories.
 
 ### Fixed
 
@@ -60,5 +63,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 - Added bounded pending remote requests, timeouts, no retries, and status-only failure reporting.
 - Added strict Core lifecycle errors, runtime input bounds, immutable result snapshots, and hostile-input containment.
 
-[Unreleased]: https://github.com/Jeecabs/pi-tooltime/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/Jeecabs/pi-tooltime/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/Jeecabs/pi-tooltime/releases/tag/v1.1.0
 [1.0.0]: https://github.com/Jeecabs/pi-tooltime/releases/tag/v1.0.0

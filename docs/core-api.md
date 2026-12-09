@@ -15,7 +15,7 @@ Add a release tag to a consuming project:
 ```json
 {
   "dependencies": {
-    "pi-tooltime": "github:Jeecabs/pi-tooltime#v1.0.0"
+    "pi-tooltime": "github:Jeecabs/pi-tooltime#v1.1.0"
   }
 }
 ```

@@ -35,7 +35,7 @@ body:
     id: version
     attributes:
       label: Pi Tooltime version
-      placeholder: 1.0.0
+      placeholder: 1.1.0
   - type: checkboxes
     id: privacy
     attributes:

@@ -23,7 +23,7 @@ Pi Tooltime currently uses the MIT License. Change the license only through a se
 Set a shell variable for the release tag:
 
 ```bash
-export TAG=v1.0.0
+export TAG=v1.1.0
 ```
 
 Make sure these values agree:

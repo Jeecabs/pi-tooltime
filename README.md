@@ -20,10 +20,10 @@ Pi Tooltime inspects task prompts, tool inputs, and tool results in memory. It p
 
 ## Install
 
-Install the pinned stable v1.0.0 release:
+Install the pinned stable v1.1.0 release:
 
 ```bash
-pi install git:github.com/Jeecabs/pi-tooltime@v1.0.0
+pi install git:github.com/Jeecabs/pi-tooltime@v1.1.0
 ```
 
 Pin the exact tag and review the changelog before an upgrade.
@@ -219,16 +219,16 @@ Pi Tooltime uses the `MIT` License. See [LICENSE](LICENSE).
 Use the same package source that appears in `pi list`. For the pinned global install above, run:
 
 ```bash
-pi remove git:github.com/Jeecabs/pi-tooltime@v1.0.0
+pi remove git:github.com/Jeecabs/pi-tooltime@v1.1.0
 ```
 
 For a project-local install, include both the source and `-l`:
 
 ```bash
-pi remove git:github.com/Jeecabs/pi-tooltime@v1.0.0 -l
+pi remove git:github.com/Jeecabs/pi-tooltime@v1.1.0 -l
 ```
 
-Omit `@v1.0.0` if you installed the unpinned source. Restart Pi or run `/reload` after removal.
+Omit `@v1.1.0` if you installed the unpinned source. Restart Pi or run `/reload` after removal.
 
 The remove command does not delete analytics or config. Stop all Pi processes before the next commands. They permanently delete local Tooltime data and user-global Tooltime config.
 
